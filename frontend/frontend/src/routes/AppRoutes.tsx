@@ -17,6 +17,7 @@ import { NaoEncontradaPage } from '@/pages/NaoEncontrada/NaoEncontradaPage';
 import { RelatoriosPage } from '@/pages/Relatorios/RelatoriosPage';
 import { SaidasPage } from '@/pages/Saidas/SaidasPage';
 import { UsuariosPage } from '@/pages/Usuarios/UsuariosPage';
+import { VerificarCertificadoPage } from '@/pages/VerificarCertificado/VerificarCertificadoPage';
 import { NAVEGACAO, rotaInicial, type CaminhoApp } from './navegacao';
 import { RotaProtegida } from './RotaProtegida';
 
@@ -47,6 +48,7 @@ export function AppRoutes() {
       <Route element={<PublicLayout />}>
         <Route index element={<HomePage />} />
         <Route path="login" element={<LoginPage />} />
+        <Route path="verificar-certificado" element={<VerificarCertificadoPage />} />
       </Route>
 
       <Route

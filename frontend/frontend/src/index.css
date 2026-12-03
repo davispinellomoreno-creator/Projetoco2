@@ -6,7 +6,7 @@
   html {
     scroll-behavior: smooth;
     /* Compensa o cabeçalho fixo ao navegar por âncoras */
-    scroll-padding-top: 5rem;
+    scroll-padding-top: 4rem;
   }
 
   body {

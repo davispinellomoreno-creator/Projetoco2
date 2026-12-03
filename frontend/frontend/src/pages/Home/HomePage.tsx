@@ -1,12 +1,25 @@
-// Página inicial provisória. O conteúdo completo (src/components/home) vem em outra etapa.
+import { ComoFunciona } from '@/components/home/ComoFunciona';
+import { Contato } from '@/components/home/Contato';
+import { Hero } from '@/components/home/Hero';
+import { Impacto } from '@/components/home/Impacto';
+import { Materiais } from '@/components/home/Materiais';
+import { Ods12 } from '@/components/home/Ods12';
+import { ParaQuem } from '@/components/home/ParaQuem';
+import { PorQueReciclar } from '@/components/home/PorQueReciclar';
+import { VerificarCertificado } from '@/components/home/VerificarCertificado';
+
 export function HomePage() {
   return (
-    <section className="mx-auto max-w-conteudo px-4 py-20 sm:px-6">
-      <h1 className="text-3xl font-extrabold sm:text-4xl">EcoMetal SGI</h1>
-      <p className="mt-3 max-w-2xl text-cinza-metal">
-        Gestão de compra e venda de sucatas e metais, com rastreio de lotes e cálculo do impacto
-        ambiental da reciclagem.
-      </p>
-    </section>
+    <>
+      <Hero />
+      <Impacto />
+      <ComoFunciona />
+      <PorQueReciclar />
+      <Ods12 />
+      <ParaQuem />
+      <VerificarCertificado />
+      <Materiais />
+      <Contato />
+    </>
   );
 }
